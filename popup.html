@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 320px;
+      padding: 16px;
+      font-family: -apple-system, sans-serif;
+      background: #fff;
+    }
+    h2 {
+      font-size: 14px;
+      color: #333;
+      margin: 0 0 12px 0;
+    }
+    #status {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 12px;
+    }
+    .email-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      background: #f7f7f7;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+    .save-btn {
+      background: #fe2c55;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 4px 10px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .save-btn.saved {
+      background: #ccc;
+    }
+    #saved-list {
+      margin-top: 16px;
+      border-top: 1px solid #eee;
+      padding-top: 12px;
+    }
+    #saved-list h3 {
+      font-size: 12px;
+      color: #666;
+      margin: 0 0 8px 0;
+    }
+    .saved-email {
+      font-size: 12px;
+      color: #333;
+      padding: 4px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    #export-btn {
+      width: 100%;
+      margin-top: 12px;
+      padding: 8px;
+      background: #333;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    #export-btn:hover {
+      background: #555;
+    }
+    .empty {
+      font-size: 12px;
+      color: #bbb;
+      text-align: center;
+      padding: 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎯 TikTok Gmail Finder</h2>
+  <div id="status">正在扫描当前页面...</div>
+  <div id="email-list"></div>
+
+  <div id="saved-list">
+    <h3>已保存的达人 (<span id="saved-count">0</span>)</h3>
+    <div id="saved-emails"></div>
+    <button id="export-btn">一键导出 CSV</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Gmail Finder",
+  "version": "1.0",
+  "description": "自动识别TikTok达人主页bio中的Gmail地址，一键保存",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://www.tiktok.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["content.js", "floating.js"]
+    }
+  ]
+}
